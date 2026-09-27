@@ -80,7 +80,7 @@ Link is in the description. Modrinth, GitHub, pick wherever you want to download
 **Version:** 1.5.0
 **Author:** Dennis_thegamer
 **License:** MIT
-**Modrinth:** https://modrinth.com/mod/auto-shulker-inventory
+**Modrinth:** https://modrinth.com/mod/auto-shulker-inventory-loader
 **GitHub:** https://github.com/DennisTheGamer/auto-shulker-inventory
 
 ---

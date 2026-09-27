@@ -68,7 +68,7 @@ Configure the mod to your preferences:
 
 ## Download
 
-**Modrinth:** https://modrinth.com/mod/auto-shulker-inventory
+**Modrinth:** https://modrinth.com/mod/auto-shulker-inventory-loader
 
 **GitHub:** https://github.com/DennisTheGamer/auto-shulker-inventory
 

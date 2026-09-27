@@ -39,7 +39,7 @@ Other Minecraft versions live on their own branches:
 
 ## Download
 
-Download the latest release from [Modrinth](https://modrinth.com/mod/auto-shulker-inventory) or [GitHub Releases](https://github.com/DennisTheGamer/auto-shulker-inventory/releases).
+Download the latest release from [Modrinth](https://modrinth.com/mod/auto-shulker-inventory-loader) or [GitHub Releases](https://github.com/DennisTheGamer/auto-shulker-inventory/releases).
 
 Pick the JAR that matches your Minecraft version **and** your mod loader (`fabric` or `neoforge`):
 
@@ -103,4 +103,4 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## Support
 
 - Report bugs on [GitHub Issues](https://github.com/DennisTheGamer/auto-shulker-inventory/issues)
-- Visit the [Modrinth page](https://modrinth.com/mod/auto-shulker-inventory) for more information
+- Visit the [Modrinth page](https://modrinth.com/mod/auto-shulker-inventory-loader) for more information
