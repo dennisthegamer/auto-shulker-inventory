@@ -24,7 +24,7 @@ public class AutoShulkerInventoryFabricClient implements ClientModInitializer {
 
 		ScreenEvents.AFTER_INIT.register((client, screen, scaledWidth, scaledHeight) -> {
 			if (screen instanceof InventoryScreen inventoryScreen) {
-				ScreenEvents.afterExtract(screen).register((s, graphics, mouseX, mouseY, tickDelta) ->
+				ScreenEvents.afterExtract(screen).register((s, graphics) ->
 					SlotSelectionHandler.renderHighlight(inventoryScreen, graphics));
 				ScreenKeyboardEvents.afterKeyPress(screen).register((s, keyEvent) ->
 					SlotSelectionHandler.handleKeyPress(inventoryScreen, keyEvent));

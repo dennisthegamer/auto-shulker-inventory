@@ -1,12 +1,12 @@
 # Automatically create GitHub releases with build artifacts
-# for every push to the mc26.3 branch
+# for every push to the mc26.4 branch
 
 name: Release
 
 on:
   push:
     branches:
-      - mc26.3
+      - mc26.4
 
 jobs:
   build:
@@ -134,8 +134,8 @@ jobs:
           ## Compatibility
 
           - **Minecraft:** ${{ needs.build.outputs.minecraft_version }}
-          - **Fabric:** Fabric Loader ${{ needs.build.outputs.loader_version }}+, Fabric API ${{ needs.build.outputs.fabric_version }}, YetAnotherConfigLib
-          - **NeoForge:** ${{ needs.build.outputs.neoforge_version }}+, YetAnotherConfigLib
+          - **Fabric:** Fabric Loader ${{ needs.build.outputs.loader_version }}+, Fabric API ${{ needs.build.outputs.fabric_version }}; YetAnotherConfigLib optional (config screen)
+          - **NeoForge:** ${{ needs.build.outputs.neoforge_version }}+; YetAnotherConfigLib optional (config screen)
           - **Java:** 25+
 
           ## Build Artifacts
@@ -150,9 +150,9 @@ jobs:
 
           ---
 
-          **Installation:** Download the JAR matching your mod loader and place it in your mods folder. On Fabric you also need Fabric API and YetAnotherConfigLib; on NeoForge you need YetAnotherConfigLib.
+          **Installation:** Download the JAR matching your mod loader and place it in your mods folder. On Fabric you also need Fabric API. YetAnotherConfigLib is optional and only adds the in-game config screen.
 
-          For detailed installation instructions, see the [README](https://github.com/DennisTheGamer/auto-shulker-inventory/blob/mc26.3/README.md).
+          For detailed installation instructions, see the [README](https://github.com/DennisTheGamer/auto-shulker-inventory/blob/mc26.4/README.md).
           RELEASE_BODY
 
       - name: Verify release artifacts
@@ -190,8 +190,8 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
-          tag_name: v${{ needs.build.outputs.mod_version }}-mc26.3
-          name: Auto Shulker Inventory Loader v${{ needs.build.outputs.mod_version }} (MC 26.3)
+          tag_name: v${{ needs.build.outputs.mod_version }}-mc26.4
+          name: Auto Shulker Inventory Loader v${{ needs.build.outputs.mod_version }} (MC 26.4)
           prerelease: false
           body_path: release_body.md
           files: |

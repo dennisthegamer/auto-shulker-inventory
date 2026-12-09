@@ -8,9 +8,12 @@ modId = "inventory_shulker"
 version = "${version}"
 displayName = "Auto Shulker Inventory Loader"
 displayURL = "https://modrinth.com/mod/auto-shulker-inventory-loader"
+# logoFile alone triggers a NeoForge 26.4 warning screen that crashes when narrated
+# ("sibling is null"); iconFile silences it.
 logoFile = "assets/inventory_shulker/icon.png"
+iconFile = "assets/inventory_shulker/icon.png"
 authors = "Dennis_thegamer"
-description = '''Automatically stores items in shulker boxes when inventory is full. Compatible with Minecraft 26.2'''
+description = '''Automatically stores items in shulker boxes when inventory is full. Compatible with Minecraft 26.4'''
 
 [[mixins]]
 config = "inventory_shulker.mixins.json"
@@ -18,14 +21,15 @@ config = "inventory_shulker.mixins.json"
 [[dependencies.inventory_shulker]]
 modId = "neoforge"
 type = "required"
-versionRange = "[26.3,26.4)"
+# [26.4,) would NOT match the only 26.4 build, 26.4.0.0-beta (beta < release).
+versionRange = "[26.4.0.0-beta,)"
 ordering = "NONE"
 side = "BOTH"
 
 [[dependencies.inventory_shulker]]
 modId = "minecraft"
 type = "required"
-versionRange = "[26.3,26.4)"
+versionRange = "[26.4,26.5)"
 ordering = "NONE"
 side = "BOTH"
 

@@ -6,6 +6,7 @@ import com.mojang.blaze3d.platform.InputConstants;
 import net.minecraft.client.KeyMapping;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.components.inventory.SlotWidget;
 import net.minecraft.client.gui.screens.inventory.InventoryScreen;
 import net.minecraft.client.input.KeyEvent;
 import net.minecraft.network.chat.Component;
@@ -40,7 +41,11 @@ public class SlotSelectionHandler {
             return;
         }
 
-        Slot hovered = ((AbstractContainerScreenAccessor) screen).autoshulker$getHoveredSlot();
+        SlotWidget hoveredWidget = ((AbstractContainerScreenAccessor) screen).autoshulker$getHoveredSlot();
+        if (hoveredWidget == null) {
+            return;
+        }
+        Slot hovered = hoveredWidget.slot();
         if (hovered == null || hovered.container != minecraft.player.getInventory()) {
             return;
         }

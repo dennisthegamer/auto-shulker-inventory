@@ -3,7 +3,7 @@
 	"id": "inventory_shulker",
 	"version": "${version}",
 	"name": "Auto Shulker Inventory Loader",
-	"description": "Automatically stores items in shulker boxes when inventory is full. Compatible with Minecraft 26.3",
+	"description": "Automatically stores items in shulker boxes when inventory is full. Compatible with Minecraft 26.4",
 	"authors": [
 		"Dennis_thegamer"
 	],
@@ -29,8 +29,8 @@
 		"inventory_shulker.mixins.json"
 	],
 	"depends": {
-		"fabricloader": ">=0.19.5",
-		"minecraft": "~26.3-",
+		"fabricloader": ">=0.20.0",
+		"minecraft": "~26.4-",
 		"java": ">=25",
 		"fabric-api": "*"
 	},

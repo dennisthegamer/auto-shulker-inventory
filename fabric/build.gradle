@@ -56,7 +56,7 @@ loom {
 }
 
 processResources {
-	def props = [version: project.mod_version, mc: project.minecraft_version, loader: project.loader_version]
+	def props = [version: project.version, mc: project.minecraft_version, loader: project.loader_version]
 	inputs.properties props
 	filesMatching('fabric.mod.json') { expand props }
 }

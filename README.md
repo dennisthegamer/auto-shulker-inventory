@@ -14,28 +14,24 @@ A Minecraft mod for **Fabric and NeoForge** that automatically stores items in s
 
 ## Compatibility
 
-This branch (`mc26.2`) supports **Minecraft 26.2** on both loaders:
+There is a separate download for every Minecraft version – pick the file that matches your game version and mod loader.
 
-### Fabric
-- Fabric Loader 0.19.3+
-- Fabric API required
-- YetAnotherConfigLib (YACL) required
-- ModMenu (optional, recommended — adds the config button)
-- Java 25+
+| Minecraft | Fabric | NeoForge | Java |
+|---|:---:|:---:|:---:|
+| 26.4 | ✅ | ✅¹ | 25+ |
+| 26.3 | ✅ | ✅ | 25+ |
+| 26.2 | ✅ | ✅ | 25+ |
+| 26.1 – 26.1.2 | ✅ | 26.1.2 only | 25+ |
+| 1.21.9 – 1.21.11 | ✅ | ✅ | 21+ |
+| 1.21.6 – 1.21.8 | ✅ | ✅ | 21+ |
+| 1.21 – 1.21.5 | ✅ | ✅ | 21+ |
 
-### NeoForge
-- NeoForge 26.2+
-- YetAnotherConfigLib (YACL) required
-- Java 25+
+¹ Requires NeoForge 26.4.0.0-beta or newer.
 
-Other Minecraft versions live on their own branches:
-
-| Branch | Minecraft | Loaders |
-|---|---|---|
-| `mc1.21-1.21.8` | 1.21 – 1.21.8 | Fabric + NeoForge |
-| `mc1.21.9-1.21.11` | 1.21.9 – 1.21.11 | Fabric + NeoForge |
-| `mc26.1` | 26.1 – 26.1.2 | Fabric + NeoForge |
-| `mc26.2` | 26.2 | Fabric + NeoForge |
+- **Fabric API** – required on Fabric
+- **YACL** (YetAnotherConfigLib) – optional, adds the in-game config screen
+- **Mod Menu** – optional, Fabric only: opens the config screen from the mod list
+- **Server** – install it on the server for multiplayer (storage runs there); players without the mod can still join. In singleplayer just install it in your game
 
 ## Download
 
@@ -45,23 +41,25 @@ Pick the JAR that matches your Minecraft version **and** your mod loader (`fabri
 
 | Minecraft | Fabric | NeoForge |
 |---|---|---|
-| 1.21 – 1.21.8 | `auto_shulker_inventory-fabric-1.5.0+mc1.21-1.21.8.jar` | `auto_shulker_inventory-neoforge-1.5.0+mc1.21-1.21.8.jar` |
-| 1.21.9 – 1.21.11 | `auto_shulker_inventory-fabric-1.5.0+mc1.21.9-1.21.11.jar` | `auto_shulker_inventory-neoforge-1.5.0+mc1.21.9-1.21.11.jar` |
-| 26.1 – 26.1.2 | `auto_shulker_inventory-fabric-1.5.0+mc26.1-26.1.2.jar` | `auto_shulker_inventory-neoforge-1.5.0+mc26.1-26.1.2.jar` |
-| 26.2 | `auto_shulker_inventory-fabric-1.5.0+mc26.2.jar` | `auto_shulker_inventory-neoforge-1.5.0+mc26.2.jar` |
+| 1.21 – 1.21.8 | `auto_shulker_inventory-fabric-1.5.1+mc1.21-1.21.8.jar` | `auto_shulker_inventory-neoforge-1.5.1+mc1.21-1.21.8.jar` |
+| 1.21.9 – 1.21.11 | `auto_shulker_inventory-fabric-1.5.1+mc1.21.9-1.21.11.jar` | `auto_shulker_inventory-neoforge-1.5.1+mc1.21.9-1.21.11.jar` |
+| 26.1 – 26.1.2 | `auto_shulker_inventory-fabric-1.5.1+mc26.1-26.1.2.jar` | `auto_shulker_inventory-neoforge-1.5.1+mc26.1.2.jar` (26.1.2 only) |
+| 26.2 | `auto_shulker_inventory-fabric-1.5.1+mc26.2.jar` | `auto_shulker_inventory-neoforge-1.5.1+mc26.2.jar` |
+| 26.3 | `auto_shulker_inventory-fabric-1.5.1+mc26.3.jar` | `auto_shulker_inventory-neoforge-1.5.1+mc26.3.jar` |
+| 26.4 | `auto_shulker_inventory-fabric-1.5.2+mc26.4.jar` | `auto_shulker_inventory-neoforge-1.5.2+mc26.4.jar` |
 
 ## Installation
 
 ### Fabric
 1. Install [Fabric Loader](https://fabricmc.net/use/)
-2. Download [Fabric API](https://modrinth.com/mod/fabric-api) and [YetAnotherConfigLib](https://modrinth.com/mod/yacl)
+2. Download [Fabric API](https://modrinth.com/mod/fabric-api) (optionally [YetAnotherConfigLib](https://modrinth.com/mod/yacl) for the config screen)
 3. Download Auto Shulker Inventory Loader (the `-fabric` JAR)
 4. Place the JAR files in your `mods` folder
 5. Launch Minecraft
 
 ### NeoForge
 1. Install [NeoForge](https://neoforged.net/)
-2. Download [YetAnotherConfigLib](https://modrinth.com/mod/yacl)
+2. Optionally download [YetAnotherConfigLib](https://modrinth.com/mod/yacl) for the config screen
 3. Download Auto Shulker Inventory Loader (the `-neoforge` JAR)
 4. Place the JAR files in your `mods` folder
 5. Launch Minecraft
@@ -82,7 +80,7 @@ git clone https://github.com/DennisTheGamer/auto-shulker-inventory.git
 cd auto-shulker-inventory
 
 # Check out the branch for your target Minecraft version, e.g.:
-git checkout mc26.2
+git checkout mc26.4
 
 # Build both loader jars
 ./gradlew build

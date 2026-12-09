@@ -13,13 +13,14 @@
 ### 🎮 Player-Friendly
 - **Zero configuration required** - Works perfectly out of the box
 - **Visual & audio feedback** - Optional chat notifications and sound effects when items are auto-stored
-- **All shulker variants** - Supports all 17 shulker box colors plus the undyed variant
+- **All shulker variants** - Supports all 16 dyed shulker box colors plus the undyed variant
 - **In-game config screen** - Customize settings through a YetAnotherConfigLib screen (opened via ModMenu on Fabric, or the Mods list on NeoForge)
 
 ### 🌐 Multiplayer Ready
 - **Server-side processing** - Full multiplayer compatibility with proper server-side handling
 - **Performance optimized** - Minimal performance impact, even on busy servers
-- **No client requirement** - Works on servers even if not all players have it installed
+- **Install it on the server** - Storage runs on the server, so multiplayer servers need the mod (in singleplayer, just install it in your game)
+- **No client requirement** - Players without the mod can still join and are served with the server's default settings; players who have it installed get their own personal settings applied
 
 ## ⚙️ Customization
 
@@ -32,12 +33,24 @@ Configure the mod to your preferences:
 
 ## 📋 Requirements
 
-- **Minecraft**: 1.21 – 26.2
-- **Loader**: Fabric or NeoForge
-- **Fabric API**: Required (Fabric only)
-- **YetAnotherConfigLib (YACL)**: Required (provides the config screen)
-- **Java**: 21 or higher (25+ on Minecraft 26.x)
-- **ModMenu**: Optional on Fabric (adds the config button)
+There is a separate download for every Minecraft version – pick the file that matches your game version and mod loader.
+
+| Minecraft | Fabric | NeoForge | Java |
+|---|:---:|:---:|:---:|
+| 26.4 | ✅ | ✅¹ | 25+ |
+| 26.3 | ✅ | ✅ | 25+ |
+| 26.2 | ✅ | ✅ | 25+ |
+| 26.1 – 26.1.2 | ✅ | 26.1.2 only | 25+ |
+| 1.21.9 – 1.21.11 | ✅ | ✅ | 21+ |
+| 1.21.6 – 1.21.8 | ✅ | ✅ | 21+ |
+| 1.21 – 1.21.5 | ✅ | ✅ | 21+ |
+
+¹ Requires NeoForge 26.4.0.0-beta or newer.
+
+- **Fabric API** – required on Fabric
+- **YACL** (YetAnotherConfigLib) – optional, adds the in-game config screen
+- **Mod Menu** – optional, Fabric only: opens the config screen from the mod list
+- **Server** – install it on the server for multiplayer (storage runs there); players without the mod can still join. In singleplayer just install it in your game
 
 ## 🚀 How It Works
 
